@@ -1,23 +1,23 @@
 {
   "build": {
-    "tag": "v34.9.2",
-    "built_at": "2026-11-27T07:18:03+00:00",
-    "commit": "0e361df",
+    "tag": "v34.10.0",
+    "built_at": "2027-01-01T06:00:26+00:00",
+    "commit": "8f370e6",
     "sources": {
-      "iosevka": "v34.9.2",
+      "iosevka": "v34.10.0",
       "nerd-font-patcher": "v3.5.1",
       "lxgw-wenkai": "v1.530",
       "lxgw-wenkai-lite": "v1.530"
     },
     "prerelease": false,
-    "stable_tag": "v34.9.2"
+    "stable_tag": "v34.10.0"
   },
   "sources": {
     "iosevka": {
       "type": "git",
       "repo": "be5invis/Iosevka",
       "url": "https://github.com/be5invis/Iosevka.git",
-      "version": "v34.9.2",
+      "version": "v34.10.0",
       "dest": "vendor/iosevka"
     },
     "nerd-font-patcher": {
